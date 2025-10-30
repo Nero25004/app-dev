@@ -28,10 +28,10 @@ It follows teenage Tanjiro Kamado, who joins the Demon Slayer Corps after his fa
 ---
 
 ## My favorite moments
-> Rengoku’s fight against Akaza — emotional and epic at the same time.
-> Zenitsu vs Kaigaku - give me goosebump seeing zenitsu serious and awake at the same time.
-> Akaza backstory - very touching and emotional.
-> Shinobu vs Douma - Finally got to see her skills after waiting a long time, epic and emotional.
+- Rengoku’s fight against Akaza — emotional and epic at the same time.
+- Zenitsu vs Kaigaku - give me goosebump seeing zenitsu serious and awake at the same time.
+- Akaza backstory - very touching and emotional.
+- Shinobu vs Douma - Finally got to see her skills after waiting a long time, epic and emotional.
 
 ---
 
